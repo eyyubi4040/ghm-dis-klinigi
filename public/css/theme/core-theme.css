@@ -171,6 +171,20 @@ a.pk-b--primary:hover, button.pk-b--primary:hover, .pkh-cta:hover, .pkr-send:hov
 	background: #C59B27 !important;
 }
 
+/* Universal Header Logo Sizing */
+.pkh-logo {
+	display: flex !important;
+	align-items: center !important;
+	line-height: 0 !important;
+}
+.pkh-logo img,
+.pkh-logo .pkl {
+	max-height: 58px !important;
+	height: 54px !important;
+	width: auto !important;
+	object-fit: contain !important;
+}
+
 /* Footer Logo: Pure White on dark footer background */
 .pkf-logo {
 	display: block !important;
@@ -180,7 +194,7 @@ a.pk-b--primary:hover, button.pk-b--primary:hover, .pkh-cta:hover, .pkr-send:hov
 .pkf-logo .pkl,
 .pkf-logo .pkl--white {
 	display: block !important;
-	height: 52px !important;
+	height: 58px !important;
 	width: auto !important;
 	max-width: 240px !important;
 	object-fit: contain !important;
