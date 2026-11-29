@@ -192,7 +192,7 @@ function initAppointmentBooking() {
           const confirmWa = confirm('Randevu bilginizi WhatsApp üzerinden de kliniğe iletmek ister misiniz?');
           if (confirmWa) {
             const waMsg = encodeURIComponent(`Merhaba Dt. Gözde Hilal Morkoyunlu Kliniği, web sitenizden randevu oluşturdum:\n\nAd Soyad: ${payload.name}\nTelefon: ${payload.phone}\nTedavi: ${payload.treatment}\nTarih: ${payload.appointment_date} ${payload.appointment_time}`);
-            window.open(`https://wa.me/905402134040?text=${waMsg}`, '_blank');
+            window.open(`https://wa.me/905550000000?text=${waMsg}`, '_blank');
           }
         }, 1200);
       } else {

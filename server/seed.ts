@@ -6,9 +6,9 @@ console.log("Başlangıç verileri yükleniyor...");
 const settings = [
   ["clinic_name", "Dt. Gözde Hilal Morkoyunlu Diş Kliniği"],
   ["clinic_tagline", "Kırşehir'in Öncü ve Modern Ağız ve Diş Sağlığı Kliniği"],
-  ["phone_main", "0386 213 40 40"],
-  ["phone_mobile", "0540 213 40 40"],
-  ["whatsapp", "905402134040"],
+  ["phone_main", "0555 000 00 00"],
+  ["phone_mobile", "0555 000 00 00"],
+  ["whatsapp", "905550000000"],
   ["email", "iletisim@gozdehilalmorkoyunlu.com"],
   ["address", "Nasuh Dede Mah. Prof. Dr. Mehmet Ali Altın Bulvarı No:14/A, Merkez / KIRŞEHİR"],
   ["working_hours", "Pazartesi - Cumartesi: 09:00 - 19:00"],
