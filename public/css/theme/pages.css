@@ -46,7 +46,7 @@ body .elementor .elementor-element.pk-doc-role .elementor-heading-title, body .e
 	display: inline-flex; align-items: center; gap: 10px; margin: 0; color: #C59B27; font-family: var(--pk-font); font-size: 15px; font-weight: 500; line-height: 1.4;
 }
 body .elementor .elementor-element.pk-doc-role .elementor-heading-title::before {
-	content: ""; width: 16px; height: 16px; flex: none; background: url("/images/logo.png") center / contain no-repeat;
+	content: ""; width: 16px; height: 16px; flex: none; background: url("/images/ghmlogo.png?v=3") center / contain no-repeat;
 }
 body .elementor .elementor-element.pk-doc-name .elementor-heading-title { margin: 10px 0 0; color: var(--pk-ink); font-family: var(--pk-font); font-size: clamp(32px, 3.4vw, 48px); line-height: 1.05; font-weight: 600; letter-spacing: -0.035em; }
 body .elementor .elementor-element.pk-doc-bio { margin-top: 24px; max-width: 38em; }

@@ -110,7 +110,7 @@
   <!-- Login Modal -->
   <div id="login-modal" class="modal-overlay active" style="background:rgba(10,15,22,0.95);">
     <div class="modal-box" style="max-width:400px; padding:32px; text-align:center;">
-      <img src="/images/logo.png" alt="Logo" style="height:50px; margin:0 auto 20px;">
+      <img src="/images/ghmlogo.png?v=3" alt="Logo" style="height:50px; margin:0 auto 20px;">
       <h3 style="margin-bottom:8px;">Yönetici Girişi</h3>
       <p style="color:var(--light-muted); font-size:0.9rem; margin-bottom:20px;">Kliniği yönetmek için parolanızı girin.</p>
       <form id="admin-login-form">
@@ -127,7 +127,7 @@
     <header class="site-header" style="background:#ffffff; border-bottom:1px solid var(--light-border);">
       <div class="container navbar">
         <a href="/" class="brand-logo">
-          <img src="/images/logo.png" alt="Logo" style="height:46px;">
+          <img src="/images/ghmlogo.png?v=3" alt="Logo" style="height:46px;">
         </a>
         <div style="display:flex; align-items:center; gap:16px;">
           <span style="font-size:0.9rem; color:var(--light-muted);">Yönetici Oturumu Açık</span>
@@ -362,7 +362,7 @@
           container.innerHTML = json.data.map(item => `
             <div class="media-card">
               <a href="${esc(item.url)}" target="_blank" rel="noopener">
-                <img src="${esc(item.url)}" alt="${esc(item.name)}" loading="lazy" onerror="this.src='/images/logo.png'">
+                <img src="${esc(item.url)}" alt="${esc(item.name)}" loading="lazy" onerror="this.src='/images/ghmlogo.png?v=3'">
               </a>
               <div class="media-info" title="${esc(item.name)}">
                 ${esc(item.name)}
