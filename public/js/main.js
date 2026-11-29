@@ -1,5 +1,5 @@
 /**
- * Dt. Gözde Hilal Morkoyunlu Diş Kliniği - İnteraktif İstemci Scripti
+ * Dt. Gülşen Hira Mirza Diş Kliniği - İnteraktif İstemci Scripti
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -191,7 +191,7 @@ function initAppointmentBooking() {
         setTimeout(() => {
           const confirmWa = confirm('Randevu bilginizi WhatsApp üzerinden de kliniğe iletmek ister misiniz?');
           if (confirmWa) {
-            const waMsg = encodeURIComponent(`Merhaba Dt. Gözde Hilal Morkoyunlu Kliniği, web sitenizden randevu oluşturdum:\n\nAd Soyad: ${payload.name}\nTelefon: ${payload.phone}\nTedavi: ${payload.treatment}\nTarih: ${payload.appointment_date} ${payload.appointment_time}`);
+            const waMsg = encodeURIComponent(`Merhaba Dt. Gülşen Hira Mirza Kliniği, web sitenizden randevu oluşturdum:\n\nAd Soyad: ${payload.name}\nTelefon: ${payload.phone}\nTedavi: ${payload.treatment}\nTarih: ${payload.appointment_date} ${payload.appointment_time}`);
             window.open(`https://wa.me/905550000000?text=${waMsg}`, '_blank');
           }
         }, 1200);

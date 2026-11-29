@@ -1,6 +1,6 @@
-# Dt. Gözde Hilal Morkoyunlu Diş Kliniği - Web Platformu
+# Dt. Gülşen Hira Mirza Diş Kliniği - Web Platformu
 
-Kırşehir Merkez'de hizmet veren **Dt. Gözde Hilal Morkoyunlu Diş Kliniği** için özel olarak geliştirilmiş yüksek performanslı, ultra lüks ve modern web platformu.
+Kırşehir Merkez'de hizmet veren **Dt. Gülşen Hira Mirza Diş Kliniği** için özel olarak geliştirilmiş yüksek performanslı, ultra lüks ve modern web platformu.
 
 ## 🚀 Teknolojik Altyapı
 - **Çalışma Ortamı:** Bun 1.4.4 (Yüksek hızlı TypeScript/JavaScript runtime)

@@ -83,7 +83,7 @@ export async function handleApiRequest(req: Request): Promise<Response> {
 
       return Response.json({
         ok: true,
-        message: "Randevu talebiniz başarıyla alındı. Dt. Gözde Hilal Morkoyunlu Kliniği olarak en kısa sürede sizi arayacağız.",
+        message: "Randevu talebiniz başarıyla alındı. Dt. Gülşen Hira Mirza Kliniği olarak en kısa sürede sizi arayacağız.",
       }, { headers: corsHeaders });
     }
 

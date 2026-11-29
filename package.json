@@ -1,7 +1,7 @@
 {
   "name": "ghm-dis-klinigi",
   "version": "1.0.0",
-  "description": "Dt. Gözde Hilal Morkoyunlu Diş Kliniği - Kırşehir Ağız ve Diş Sağlığı Merkezi",
+  "description": "Dt. Gülşen Hira Mirza Diş Kliniği - Kırşehir Ağız ve Diş Sağlığı Merkezi",
   "main": "server/index.ts",
   "type": "module",
   "scripts": {

@@ -54,6 +54,8 @@ const server = Bun.serve({
     // URL Aliases
     const aliases: Record<string, string> = {
       "dis-eti-tedavileri": "dis-eti-periodontal-hastaliklar-ve-tedavileri",
+      "gulsen-hira-mirza": "hekimimiz",
+      "dt-gulsen-hira-mirza": "hekimimiz",
       "gozde-hilal-morkoyunlu": "hekimimiz",
       "dt-gozde-hilal-morkoyunlu": "hekimimiz",
       "tedavilerimiz": "tedaviler",
@@ -116,7 +118,7 @@ const server = Bun.serve({
 });
 
 console.log(`\n============================================================`);
-console.log(`✨ Dt. Gözde Hilal Morkoyunlu Diş Kliniği Web Platformu`);
+console.log(`✨ Dt. Gülşen Hira Mirza Diş Kliniği Web Platformu`);
 console.log(`🚀 Bun Sunucusu Başlatıldı: http://localhost:${server.port}`);
 console.log(`📁 Statik Dizin: ${PUBLIC_DIR}`);
 console.log(`============================================================\n`);

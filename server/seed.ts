@@ -4,16 +4,16 @@ console.log("Başlangıç verileri yükleniyor...");
 
 // Clinic settings
 const settings = [
-  ["clinic_name", "Dt. Gözde Hilal Morkoyunlu Diş Kliniği"],
+  ["clinic_name", "Dt. Gülşen Hira Mirza Diş Kliniği"],
   ["clinic_tagline", "Kırşehir'in Öncü ve Modern Ağız ve Diş Sağlığı Kliniği"],
   ["phone_main", "0555 000 00 00"],
   ["phone_mobile", "0555 000 00 00"],
   ["whatsapp", "905550000000"],
-  ["email", "iletisim@gozdehilalmorkoyunlu.com"],
+  ["email", "iletisim@gulsenhiramirza.com"],
   ["address", "Nasuh Dede Mah. Prof. Dr. Mehmet Ali Altın Bulvarı No:14/A, Merkez / KIRŞEHİR"],
   ["working_hours", "Pazartesi - Cumartesi: 09:00 - 19:00"],
   ["emergency_hours", "Acil Nöbetçi Diş Hekimi Hattı: 7/24"],
-  ["instagram", "https://www.instagram.com/gozde_hilal_morkoyunlu/"],
+  ["instagram", "https://www.instagram.com/gulsen_hira_mirza/"],
   ["google_maps", "https://maps.google.com/?q=Kırşehir+Merkez"],
   ["experience_years", "12+"],
   ["happy_patients", "7500+"],
@@ -38,7 +38,7 @@ const sampleReviews = [
     city: "Kırşehir / Merkez",
     rating: 5,
     treatment: "Zirkonyum Kaplama & Gülüş Tasarımı",
-    comment: "Gözde Hanım ve ekibine sonsuz teşekkürler. Yıllardır gülerken dişlerimi saklardım, yapılan zirkonyum kaplamalar hem o kadar doğal hem de o kadar estetik oldu ki herkes dişlerimi soruyor. Kırşehir'de böylesine üst düzey bir klinik olması büyük şans.",
+    comment: "Gülşen Hanım ve ekibine sonsuz teşekkürler. Yıllardır gülerken dişlerimi saklardım, yapılan zirkonyum kaplamalar hem o kadar doğal hem de o kadar estetik oldu ki herkes dişlerimi soruyor. Kırşehir'de böylesine üst düzey bir klinik olması büyük şans.",
     date: "2026-11-04"
   },
   {
@@ -46,7 +46,7 @@ const sampleReviews = [
     city: "Kırşehir / Kaman",
     rating: 5,
     treatment: "Straumann İmplant Tedavisi",
-    comment: "Çok korkarak gittiğim implant operasyonunu sıfır ağrıyla tamamladık. Kliniğin hijyeni, kullanılan cihazların son teknoloji oluşu ve Gözde Hocamın güven veren samimi yaklaşımı harikaydı. Kesinlikle tavsiye ederim.",
+    comment: "Çok korkarak gittiğim implant operasyonunu sıfır ağrıyla tamamladık. Kliniğin hijyeni, kullanılan cihazların son teknoloji oluşu ve Gülşen Hocamın güven veren samimi yaklaşımı harikaydı. Kesinlikle tavsiye ederim.",
     date: "2026-10-28"
   },
   {
@@ -54,7 +54,7 @@ const sampleReviews = [
     city: "Kırşehir / Mucur",
     rating: 5,
     treatment: "Invisalign (Şeffaf Plak Tedavisi)",
-    comment: "Diş teli takmak istemiyordum. Gözde Hanım şeffaf plak sürecimi başlattı. 3D ağız içi tarama ile sonucun nasıl olacağını ilk günden ekranda gördüm. 6 ay gibi kısa sürede mükemmel bir hizalanma oldu.",
+    comment: "Diş teli takmak istemiyordum. Gülşen Hanım şeffaf plak sürecimi başlattı. 3D ağız içi tarama ile sonucun nasıl olacağını ilk günden ekranda gördüm. 6 ay gibi kısa sürede mükemmel bir hizalanma oldu.",
     date: "2026-10-15"
   },
   {

@@ -1,4 +1,4 @@
-/* Dt. Gözde Hilal Morkoyunlu Diş Kliniği */
+/* Dt. Gülşen Hira Mirza Diş Kliniği */
 (function () {
 	'use strict';
 
