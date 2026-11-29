@@ -354,6 +354,61 @@ a:focus {
 	color: #C59B27 !important;
 }
 
+/* Ana sayfa Hero üzerinde: Sadece menü yazı renkleri ve telefon beyaz */
+body.home .pkh:not(.is-solid) .pkh-nav > .pkh-menu > li > a,
+body.home .pkh:not(.is-solid) .pkh-nav > .pkh-menu > li > a .pkm-label,
+body.home .pkh:not(.is-solid) .pkh-nav > .pkh-menu > li > .pkm-toggle,
+body.home .pkh:not(.is-solid) .pkh-tel {
+	color: #FFFFFF !important;
+	text-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+}
+
+body.home .pkh:not(.is-solid) .pkh-nav > .pkh-menu > li > .pkm-toggle svg,
+body.home .pkh:not(.is-solid) .pkh-tel svg {
+	color: #FFFFFF !important;
+	stroke: currentColor;
+	filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.45));
+}
+
+body.home .pkh:not(.is-solid) .pkh-nav > .pkh-menu > li > a:hover,
+body.home .pkh:not(.is-solid) .pkh-nav > .pkh-menu > li > a:hover .pkm-label,
+body.home .pkh:not(.is-solid) .pkh-tel:hover {
+	color: #E5C358 !important;
+}
+
+/* Mega menü açıldığında kartların içi beyaz zemin olduğu için metinler okunaklı koyu renkte kalır */
+body.home .pkh .pk-mega a,
+body.home .pkh .pk-mega .pkm-label {
+	color: #373736 !important;
+	text-shadow: none !important;
+}
+
+body.home .pkh .pk-mega a:hover,
+body.home .pkh .pk-mega .pkm-label:hover {
+	color: #C59B27 !important;
+}
+
+/* Sayfa aşağı kaydırıldığında (.is-solid beyaz arkaplan) menü yazıları koyu renge döner */
+body.home .pkh.is-solid .pkh-nav > .pkh-menu > li > a,
+body.home .pkh.is-solid .pkh-nav > .pkh-menu > li > a .pkm-label,
+body.home .pkh.is-solid .pkh-nav > .pkh-menu > li > .pkm-toggle,
+body.home .pkh.is-solid .pkh-tel {
+	color: #373736 !important;
+	text-shadow: none !important;
+}
+
+body.home .pkh.is-solid .pkh-nav > .pkh-menu > li > .pkm-toggle svg,
+body.home .pkh.is-solid .pkh-tel svg {
+	color: #373736 !important;
+	filter: none !important;
+}
+
+body.home .pkh.is-solid .pkh-nav > .pkh-menu > li > a:hover,
+body.home .pkh.is-solid .pkh-nav > .pkh-menu > li > a:hover .pkm-label,
+body.home .pkh.is-solid .pkh-tel:hover {
+	color: #C59B27 !important;
+}
+
 /* Brand Buttons */
 .pk-btn--primary .elementor-button,
 .elementor-button.elementor-size-sm,
