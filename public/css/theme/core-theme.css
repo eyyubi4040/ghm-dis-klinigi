@@ -414,12 +414,55 @@ button.pk-b--primary:hover,
 	line-height: 0 !important;
 }
 
+@media (min-width: 1025px) {
+	.pkh-in {
+		padding: 16px 48px !important;
+	}
+	.pkh.is-solid .pkh-in {
+		padding: 10px 48px 10px !important;
+	}
+}
+
 .pkh-logo img,
 .pkh-logo .pkl {
-	max-height: 58px !important;
-	height: 54px !important;
+	height: 84px !important;
+	max-height: 88px !important;
 	width: auto !important;
+	max-width: 280px !important;
 	object-fit: contain !important;
+	transition: height 0.3s ease, max-height 0.3s ease !important;
+}
+
+.pkh.is-solid .pkh-logo img,
+.pkh.is-solid .pkh-logo .pkl {
+	height: 70px !important;
+	max-height: 72px !important;
+}
+
+@media (max-width: 1024px) {
+	.pkh-logo img,
+	.pkh-logo .pkl {
+		height: 60px !important;
+		max-height: 64px !important;
+	}
+	.pkh.is-solid .pkh-logo img,
+	.pkh.is-solid .pkh-logo .pkl {
+		height: 54px !important;
+		max-height: 56px !important;
+	}
+}
+
+@media (max-width: 768px) {
+	.pkh-logo img,
+	.pkh-logo .pkl {
+		height: 52px !important;
+		max-height: 54px !important;
+	}
+	.pkh.is-solid .pkh-logo img,
+	.pkh.is-solid .pkh-logo .pkl {
+		height: 46px !important;
+		max-height: 48px !important;
+	}
 }
 
 /* Footer Logo: Pure White on dark footer background */
